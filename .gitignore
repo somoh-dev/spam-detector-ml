@@ -1,0 +1,12 @@
+# Private data, never commit
+*.csv
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
