@@ -51,7 +51,7 @@ You can read the whole notebook with its results directly on GitHub: [spam_detec
 To run it yourself, you need Python 3.10 or later:
 
 ```bash
-git clone https://github.com/sdi-token/spam-detector-ml.git
+git clone https://github.com/somoh-dev/spam-detector-ml.git
 cd spam-detector-ml
 python3 -m venv .venv
 source .venv/bin/activate       # Windows: .venv\Scripts\activate
