@@ -17,7 +17,7 @@ A machine learning project that classifies emails as spam or not spam. It compar
 3. **Reduce** those 25 features to 20 components with PCA, which keeps about 90% of the variance.
 4. **Classify** with Naive Bayes and Random Forest on all three feature sets, using an 80/20 train-test split.
 5. **Cluster** with K-Means to see if spam can be found without labels.
-6. **Repeat** the steps on a small dataset of our own, more recent emails.
+6. **Repeat** the steps on a small dataset of more recent emails from personal inboxes.
 
 ![Importance of each feature according to Random Forest](docs/figures/feature_importances.png)
 
@@ -38,9 +38,9 @@ Accuracy on the test set:
 
 ![K-Means clusters with all features and with the selected features](docs/figures/kmeans_clusters.png)
 
-### Our own emails
+### Emails from personal inboxes
 
-On 97 emails from our own inboxes, the accuracy was only 55–70%. The test set had just 20 emails, so these numbers are uncertain. The features also describe spam from 1999: words like "george" and "hp" say more about whose inboxes Spambase came from than about spam today.
+On 97 emails from personal inboxes, the accuracy was only 55–70%. The test set had just 20 emails, so these numbers are uncertain. The features also describe spam from 1999: words like "george" and "hp" say more about whose inboxes Spambase came from than about spam today.
 
 This dataset is not included, because it was built from private emails. The saved outputs are still in the notebook.
 
@@ -65,7 +65,7 @@ Part 1 runs from start to finish in a few minutes. The numbers may differ by a f
 
 - The scaler was fitted on the whole dataset before the split, so a little information from the test set reaches the scaled features.
 - The results come from a single train-test split, without cross-validation.
-- The model trained on Spambase was not tested on our own emails. Part 2 trains new models instead.
+- The model trained on Spambase was not tested on the personal emails. Part 2 trains new models instead.
 
 With more time, the next steps would be to fix these points, build features for modern spam such as links and images, and compare with more models, for example support vector machines or XGBoost.
 
